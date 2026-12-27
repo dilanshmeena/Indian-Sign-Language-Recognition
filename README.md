@@ -90,7 +90,7 @@ predict_sign('my_hand.jpg')
 | `IndianSignLanguage.ipynb` | Full project notebook |
 | `classes.json` | Letters in the order of the model output |
 | `README.md` | Project summary |
-
+| `isl_final_model.keras` | Final trained MobileNetV2 model |
 ## Challenges
 
 - Near-identical images made a random split unsuitable.
